@@ -9,10 +9,10 @@ media:
   - png
   - webp
 content:
-- name: fi
-  label: Suomeksi (Finnish page)
+- name: en
+  label: In English
   type: file
-  path: content/fi.yml
+  path: content/en.yml
   format: yaml
   fields:
   - name: seo
@@ -273,10 +273,10 @@ content:
       label: Contact photo
       type: string
     description: Describe what is in each photo, in this language
-- name: en
-  label: In English
+- name: fi
+  label: Suomeksi (Finnish page)
   type: file
-  path: content/en.yml
+  path: content/fi.yml
   format: yaml
   fields:
   - name: seo

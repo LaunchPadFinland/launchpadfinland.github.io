@@ -13,8 +13,8 @@
 {% if s.hide_from_google %}<meta name="robots" content="noindex, nofollow">
 {% endif %}<meta property="og:locale" content="{{ og_locale }}">
 <link rel="canonical" href="{{ s.site_url }}/{{ path }}">
-<link rel="alternate" hreflang="fi" href="{{ s.site_url }}/">
-<link rel="alternate" hreflang="en" href="{{ s.site_url }}/en/">
+<link rel="alternate" hreflang="en" href="{{ s.site_url }}/">
+<link rel="alternate" hreflang="fi" href="{{ s.site_url }}/fi/">
 <link rel="alternate" hreflang="x-default" href="{{ s.site_url }}/">
 <link rel="icon" href="{{ base }}assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,8 +33,8 @@
       {% if s.instagram %}<a href="{{ s.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
       {% if s.linkedin %}<a href="{{ s.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
       <nav class="lang-switch" aria-label="{{ ui.lang_label }}">
-        <a href="{{ './' if lang == 'fi' else base }}" lang="fi" hreflang="fi"{% if lang == 'fi' %} aria-current="page"{% endif %}>FI</a>
-        <a href="{{ 'en/' if lang == 'fi' else './' }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+        <a href="{{ './' if lang == 'fi' else 'fi/' }}" lang="fi" hreflang="fi"{% if lang == 'fi' %} aria-current="page"{% endif %}>FI</a>
+        <a href="{{ '../' if lang == 'fi' else './' }}" lang="en" hreflang="en"{% if lang == 'en' %} aria-current="page"{% endif %}>EN</a>
       </nav>
     </div>
   </div>
