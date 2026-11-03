@@ -1,0 +1,14 @@
+# Shared by both languages — contact details, photos, site address.
+site_url: https://launchpadfinland.github.io
+hide_from_google: true
+email: info.launchpadfinland@gmail.com
+facebook: https://www.facebook.com/launchpadfinland
+instagram: https://www.instagram.com/launchpadfinland/
+linkedin: https://www.linkedin.com/company/launch-pad-finland/
+images:
+  hero: assets/img/hero.jpg
+  about: assets/img/students.jpg
+  quote: assets/img/kainuu.jpg
+  international: assets/img/team.jpg
+  band: assets/img/workshop.jpg
+  contact: assets/img/aurora.jpg

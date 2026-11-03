@@ -1,0 +1,119 @@
+# Suomenkielinen sivu — edited in Pages CMS. Field names must stay as they are: build.py reads them.
+seo:
+  title: Ajattele globaalisti, kysy paikallisesti.
+  description: Kainuussa vuodesta 2016 toiminut Launch Pad Finland ry yhdistää ihmisiä, ideoita ja organisaatioita yli rajojen – ja tuo ne käyttöön lähellä kotia.
+  share_text: Kansainvälistymistä, verkostoitumista sekä kainuulaisten osallisuutta ja hyvinvointia.
+topbar: Kainuu, Suomi · vuodesta 2016
+tagline: Ajattele globaalisti, kysy paikallisesti
+menu:
+  about: Keitä olemme
+  work: Mitä teemme
+  international: Kansainvälisyys
+  projects: Hankkeet
+  contact: Yhteystiedot
+hero:
+  title_line_1: Ajattele globaalisti,
+  title_line_2: kysy paikallisesti.
+  text: Yhdistämme ihmisiä, ideoita ja organisaatioita yli rajojen – ja tuomme ne käyttöön lähellä kotia, täällä Kainuussa.
+  button_1: Tehdään yhdessä
+  button_2: Onko sinulla idea?
+about:
+  label: Keitä olemme
+  heading: Juuret Kainuussa, yhteydet yli rajojen.
+  intro: Kainuussa vuodesta 2016 toiminut Launch Pad Finland ry yhdistää ihmisiä, ideoita ja organisaatioita yli rajojen – ja tuo ne käyttöön lähellä kotia.
+  paragraphs:
+  - Keskitymme kansainvälistymiseen, alueelliseen ja kansainväliseen verkostoitumiseen sekä alueemme ihmisten – erityisesti nuorten ja nuorten aikuisten – osallisuuteen, hyvinvointiin ja elämänlaatuun.
+  - 'Nuorisotyöstä alkanut toimintamme on kasvanut laajemmaksi: nykyään järjestämme toimintaa ja palveluja niin nuorille aikuisille, perheille kuin paikallisyhteisöillekin. Koko matkan ajan olemme rakentaneet tiivistä yhteistyötä alueellisten ja kunnallisten viranomaisten, oppilaitosten, paikallisten yritysten, yhdistysten ja muiden sidosryhmien kanssa.'
+  - Uskomme, että kansainvälinen yhteistyö, erilaiset taustat ja uudet ideat tekevät yhteisöistä vahvempia – osaavampia, verkostoituneempia ja kestävämpiä. Siksi luomme ihmisille mahdollisuuksia oppia, osallistua, kehittää taitojaan ja toimia aktiivisesti omassa yhteisössään.
+work:
+  label: Mitä teemme
+  heading: Tehdään yhdessä
+  intro: Rakennamme käytännön mahdollisuuksia oppia, osallistua, kehittää uusia taitoja ja luoda pysyviä yhteyksiä.
+  cards:
+  - title: Nonformaali oppiminen ja käytännön taidot
+    text: Tekemällä oppimista – työpajoja, kursseja ja toiminnallisia harjoituksia luokkahuoneen ulkopuolella.
+  - title: Nuorten ja nuorten aikuisten osallisuus
+    text: Toimintaa, jossa nuoret pääsevät aidosti vaikuttamaan ja harjoittelemaan osallistumista omassa yhteisössään.
+  - title: Yhteisöjen kehittäminen
+    text: Kehitämme yhdessä asukkaiden, yhdistysten ja kuntien kanssa niitä paikkoja, joissa ihmiset oikeasti elävät.
+  - title: Rakentava dialogi ja fasilitointi
+    text: Fasilitoitua keskustelua erilaisten näkemysten välillä sertifioiduilla Erätauko-menetelmillä ja -työkaluilla.
+  - title: Hankesuunnittelu ja -toteutus
+    text: Ideasta rahoitetuksi ja toteutetuksi hankkeeksi – suunnittelu, hakemus, koordinointi ja raportointi.
+  - title: Kumppanuuksien rakentaminen
+    text: Oikeiden kumppaneiden löytäminen paikallisesti ja kansainvälisesti – ja yhteistyön pitäminen toimivana.
+  closing: Teemme tiivistä yhteistyötä kuntien, alueellisten viranomaisten, oppilaitosten, paikallisten yritysten, yhdistysten ja kansainvälisten kumppaneiden kanssa.
+quote:
+  text: Jos haluat kulkea nopeasti, kulje yksin. Jos haluat kulkea pitkälle, kulje yhdessä.
+  caption: Näin toimimme
+international:
+  label: Kansainvälisyys
+  heading: Kansainvälistä yhteistyötä paikallisella otteella.
+  paragraphs:
+  - Kansainvälinen yhteistyö on toimintamme ytimessä. Tuomme globaaleja ideoita, ihmisiä ja verkostoja Kainuuseen – ja avaamme paikallisille ihmisille ja organisaatioille ovia yhteistyöhön ulkomaisten kumppaneiden kanssa.
+  - Hankkeemme ovat käsitelleet nuorten osallisuutta, yhteiskunnallista yrittäjyyttä, kulttuurienvälistä viestintää, yhteisöjen kehittämistä, luovaa oppimista ja alueellista yhteistyötä.
+  link_text: Katso esimerkkejä hankkeistamme
+projects:
+  label: Hankkeitamme
+  heading: Esimerkkejä hankkeistamme
+  entries:
+  - title: Recycling Roadshow
+    text: Kiertävä ohjelma, joka vie kierrätykseen ja kiertotalouteen liittyvää oppimista yhteisöihin.
+    funder: Erasmus+
+    show: true
+  - title: Youth Project Incubator
+    text: Tukea nuorille omien hankeideoidensa muuttamiseen toteutettaviksi hankkeiksi.
+    funder: Leader-rahoitus
+    show: true
+  - title: Build & Play Academy
+    text: Luova pop-up-leikkipaikka maaseudulle – leikki yhteisön rakentamisen välineenä.
+    funder: Leader-rahoitus
+    show: true
+  - title: Social Cross-Border Entrepreneurship
+    text: Yhteiskunnallisen yrittäjyyden kehittämistä yli rajojen yhdessä Karjalan alueen kumppaneiden kanssa.
+    funder: Karelia CBC
+    show: true
+  - title: SEED
+    text: Social Entrepreneurship for Education and Development – yrittäjyystaitoja oppimisen kautta.
+    funder: Erasmus+
+    show: true
+  - title: Bridging Youth and Regional Development Through Dialogue
+    text: Jäsenneltyä vuoropuhelua nuorten ja alueen päättäjien välillä yhteistyössä Kainuun liiton kanssa.
+    funder: Interreg Aurora
+    show: true
+  - title: Navigator
+    text: Tukea kansainvälisten osaajien työllistymiseen ja kotoutumiseen Kajaanissa.
+    funder: Kajaanin kaupunki
+    show: true
+contact:
+  label: Ota yhteyttä
+  heading: Onko sinulla idea? Jutellaan.
+  text: Onko mielessäsi idea hankkeesta, tapahtumasta tai uudesta toiminnasta? Etsitkö paikallista, kansallista tai kansainvälistä kumppania? Launch Pad Finland ry on aina avoin uusille ideoille ja uudenlaiselle yhteistyölle.
+  email_button: Lähetä sähköpostia
+  facebook_button: Löydät meidät Facebookista
+news:
+  label: Mediassa
+  heading: Meistä kirjoitettua
+  entries:
+  - title: Launch Pad Finland (järjestö)
+    source: Anna Lindh Foundation
+    link: https://www.annalindhfoundation.org/
+  - title: Kajaanilainen yhdistys kehitti yhteiskunnallista yrittäjyyttä yhteistyöhankkeessa
+    source: OPH
+    link: https://www.oph.fi/
+  - title: Kokemuksia kansainvälisten opiskelijoiden työllistymispolulta
+    source: Kainuun liitto
+    link: https://kainuunliitto.fi/
+footer:
+  text: Yhdistämme ihmisiä, ideoita ja organisaatioita yli rajojen ja tuomme ne käyttöön lähellä kotia Kainuussa – vuodesta 2016.
+  on_this_page: Sivulla
+  contact_heading: Ota yhteyttä
+  place: Kainuu, Suomi
+alt:
+  logo: Launch Pad Finland ry:n logo – hehkulamppu pipo päässä
+  hero: Ryhmä lumisella vaaran laella Kainuussa kädet ilmassa
+  about: Kansainvälinen ryhmä koolla portaikossa Kajaanissa
+  quote: Luminen joki iltahämärässä Kainuussa
+  international: Kansainvälinen työpajaryhmä suunnittelemassa pöydän ääressä
+  band: Aikuisia rakentamassa pop-up-leikkipaikkaa suurista sinisistä vaahtomuovipalikoista Build & Play Academyssa
+  contact: Revontulet lumisen metsän yllä Kainuussa

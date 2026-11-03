@@ -1,0 +1,591 @@
+# Pages CMS setup (app.pagescms.org) — what LPF sees in the editor. Marina maintains this file.
+# Field names must match content/*.yml — build.py reads them.
+media:
+  input: assets/img
+  output: assets/img
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+content:
+- name: fi
+  label: Suomeksi (Finnish page)
+  type: file
+  path: content/fi.yml
+  format: yaml
+  fields:
+  - name: seo
+    label: Google & sharing
+    type: object
+    fields:
+    - name: title
+      label: Page title
+      type: string
+      description: Shown in the browser tab and Google, after 'Launch Pad Finland ry —'
+    - name: description
+      label: Google description
+      type: text
+      description: One or two sentences
+    - name: share_text
+      label: Text when shared on Facebook/LinkedIn
+      type: text
+  - name: topbar
+    label: Top bar text
+    type: string
+    description: Thin orange bar at the very top
+  - name: tagline
+    label: Tagline under the logo
+    type: string
+  - name: menu
+    label: Menu
+    type: object
+    fields:
+    - name: about
+      label: Who we are
+      type: string
+    - name: work
+      label: What we do
+      type: string
+    - name: international
+      label: International
+      type: string
+    - name: projects
+      label: Projects
+      type: string
+    - name: contact
+      label: Contact
+      type: string
+    description: Menu links; the footer uses the same words
+  - name: hero
+    label: Top of the page (big photo)
+    type: object
+    fields:
+    - name: title_line_1
+      label: Headline, line 1
+      type: string
+    - name: title_line_2
+      label: Headline, line 2 (bold)
+      type: string
+    - name: text
+      label: Text under the headline
+      type: text
+    - name: button_1
+      label: Button 1 (goes to 'What we do')
+      type: string
+    - name: button_2
+      label: Button 2 (goes to Contact)
+      type: string
+  - name: about
+    label: Who we are
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: intro
+      label: First paragraph (larger text)
+      type: text
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+  - name: work
+    label: What we do
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: intro
+      label: Intro (larger text)
+      type: text
+    - name: cards
+      label: Cards
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+    - name: closing
+      label: Closing sentence under the cards
+      type: text
+  - name: quote
+    label: Quote over the photo
+    type: object
+    fields:
+    - name: text
+      label: Quote
+      type: text
+    - name: caption
+      label: Small line under the quote
+      type: string
+  - name: international
+    label: International
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+    - name: link_text
+      label: Link to projects (arrow is added automatically)
+      type: string
+  - name: projects
+    label: Projects
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: entries
+      label: Projects
+      type: object
+      fields:
+      - name: title
+        label: Project name
+        type: string
+      - name: text
+        label: One-line description
+        type: text
+      - name: funder
+        label: Funder tag
+        type: string
+        description: e.g. Erasmus+, Leader. Empty = no tag
+      - name: show
+        label: Show on site
+        type: boolean
+        default: true
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+      description: Drag to change the order
+  - name: contact
+    label: Contact section
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: email_button
+      label: Email button text
+      type: string
+    - name: facebook_button
+      label: Facebook button text
+      type: string
+  - name: news
+    label: In the news
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: entries
+      label: Articles
+      type: object
+      fields:
+      - name: title
+        label: Headline (as in the article)
+        type: string
+      - name: source
+        label: Publication
+        type: string
+      - name: link
+        label: Link to the article
+        type: string
+        description: Full address, starting with https://
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+      description: Delete all articles to hide the section
+  - name: footer
+    label: Footer
+    type: object
+    fields:
+    - name: text
+      label: Short text under the logo
+      type: text
+    - name: on_this_page
+      label: 'Heading: page links'
+      type: string
+    - name: contact_heading
+      label: 'Heading: contact'
+      type: string
+    - name: place
+      label: Bottom-right line
+      type: string
+  - name: alt
+    label: Photo descriptions (for Google and screen readers)
+    type: object
+    fields:
+    - name: logo
+      label: Logo
+      type: string
+    - name: hero
+      label: Top photo
+      type: string
+    - name: about
+      label: '''Who we are'' photo'
+      type: string
+    - name: quote
+      label: Quote photo
+      type: string
+    - name: international
+      label: '''International'' photo'
+      type: string
+    - name: band
+      label: Wide photo between sections
+      type: string
+    - name: contact
+      label: Contact photo
+      type: string
+    description: Describe what is in each photo, in this language
+- name: en
+  label: In English
+  type: file
+  path: content/en.yml
+  format: yaml
+  fields:
+  - name: seo
+    label: Google & sharing
+    type: object
+    fields:
+    - name: title
+      label: Page title
+      type: string
+      description: Shown in the browser tab and Google, after 'Launch Pad Finland ry —'
+    - name: description
+      label: Google description
+      type: text
+      description: One or two sentences
+    - name: share_text
+      label: Text when shared on Facebook/LinkedIn
+      type: text
+  - name: topbar
+    label: Top bar text
+    type: string
+    description: Thin orange bar at the very top
+  - name: tagline
+    label: Tagline under the logo
+    type: string
+  - name: menu
+    label: Menu
+    type: object
+    fields:
+    - name: about
+      label: Who we are
+      type: string
+    - name: work
+      label: What we do
+      type: string
+    - name: international
+      label: International
+      type: string
+    - name: projects
+      label: Projects
+      type: string
+    - name: contact
+      label: Contact
+      type: string
+    description: Menu links; the footer uses the same words
+  - name: hero
+    label: Top of the page (big photo)
+    type: object
+    fields:
+    - name: title_line_1
+      label: Headline, line 1
+      type: string
+    - name: title_line_2
+      label: Headline, line 2 (bold)
+      type: string
+    - name: text
+      label: Text under the headline
+      type: text
+    - name: button_1
+      label: Button 1 (goes to 'What we do')
+      type: string
+    - name: button_2
+      label: Button 2 (goes to Contact)
+      type: string
+  - name: about
+    label: Who we are
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: intro
+      label: First paragraph (larger text)
+      type: text
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+  - name: work
+    label: What we do
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: intro
+      label: Intro (larger text)
+      type: text
+    - name: cards
+      label: Cards
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+    - name: closing
+      label: Closing sentence under the cards
+      type: text
+  - name: quote
+    label: Quote over the photo
+    type: object
+    fields:
+    - name: text
+      label: Quote
+      type: text
+    - name: caption
+      label: Small line under the quote
+      type: string
+  - name: international
+    label: International
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+    - name: link_text
+      label: Link to projects (arrow is added automatically)
+      type: string
+  - name: projects
+    label: Projects
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: entries
+      label: Projects
+      type: object
+      fields:
+      - name: title
+        label: Project name
+        type: string
+      - name: text
+        label: One-line description
+        type: text
+      - name: funder
+        label: Funder tag
+        type: string
+        description: e.g. Erasmus+, Leader. Empty = no tag
+      - name: show
+        label: Show on site
+        type: boolean
+        default: true
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+      description: Drag to change the order
+  - name: contact
+    label: Contact section
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: email_button
+      label: Email button text
+      type: string
+    - name: facebook_button
+      label: Facebook button text
+      type: string
+  - name: news
+    label: In the news
+    type: object
+    fields:
+    - name: label
+      label: Small orange label
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: entries
+      label: Articles
+      type: object
+      fields:
+      - name: title
+        label: Headline (as in the article)
+        type: string
+      - name: source
+        label: Publication
+        type: string
+      - name: link
+        label: Link to the article
+        type: string
+        description: Full address, starting with https://
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+      description: Delete all articles to hide the section
+  - name: footer
+    label: Footer
+    type: object
+    fields:
+    - name: text
+      label: Short text under the logo
+      type: text
+    - name: on_this_page
+      label: 'Heading: page links'
+      type: string
+    - name: contact_heading
+      label: 'Heading: contact'
+      type: string
+    - name: place
+      label: Bottom-right line
+      type: string
+  - name: alt
+    label: Photo descriptions (for Google and screen readers)
+    type: object
+    fields:
+    - name: logo
+      label: Logo
+      type: string
+    - name: hero
+      label: Top photo
+      type: string
+    - name: about
+      label: '''Who we are'' photo'
+      type: string
+    - name: quote
+      label: Quote photo
+      type: string
+    - name: international
+      label: '''International'' photo'
+      type: string
+    - name: band
+      label: Wide photo between sections
+      type: string
+    - name: contact
+      label: Contact photo
+      type: string
+    description: Describe what is in each photo, in this language
+- name: settings
+  label: Contact details & photos (both languages)
+  type: file
+  path: content/settings.yml
+  format: yaml
+  fields:
+  - name: email
+    label: Email address
+    type: string
+  - name: facebook
+    label: Facebook link
+    type: string
+    description: Empty = hidden
+  - name: instagram
+    label: Instagram link
+    type: string
+    description: Empty = hidden
+  - name: linkedin
+    label: LinkedIn link
+    type: string
+    description: Empty = hidden
+  - name: images
+    label: Photos
+    type: object
+    fields:
+    - name: hero
+      label: Top photo
+      type: image
+    - name: about
+      label: '''Who we are'' photo'
+      type: image
+    - name: quote
+      label: Quote photo
+      type: image
+    - name: international
+      label: '''International'' photo'
+      type: image
+    - name: band
+      label: Wide photo between sections
+      type: image
+    - name: contact
+      label: Contact photo
+      type: image
+    description: Landscape photos. Change the description in each language too.
+  - name: site_url
+    label: Site address — Marina only
+    type: string
+    description: e.g. https://launchpadfinland.fi — no slash at the end
+  - name: hide_from_google
+    label: Hide from Google — Marina only
+    type: boolean
+    description: On until the texts are approved

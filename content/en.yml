@@ -1,0 +1,119 @@
+# English page — edited in Pages CMS. Field names must stay as they are: build.py reads them.
+seo:
+  title: Think globally, ask locally.
+  description: Based in Finland's Kainuu Region and active since 2016, Launch Pad Finland ry connects people, ideas and organisations across borders — and puts them to work close to home.
+  share_text: Internationalisation, networking, and the participation and well-being of people in the Kainuu Region.
+topbar: Kainuu Region, Finland · since 2016
+tagline: Think globally, ask locally
+menu:
+  about: Who we are
+  work: What we do
+  international: International
+  projects: Projects
+  contact: Contact
+hero:
+  title_line_1: Think globally,
+  title_line_2: ask locally.
+  text: We connect people, ideas and organisations across borders — and put them to work close to home, here in the Kainuu Region.
+  button_1: Let's work together
+  button_2: Have an idea?
+about:
+  label: Who we are
+  heading: Rooted in Kainuu, connected across borders.
+  intro: Based in Finland's Kainuu Region and active since 2016, Launch Pad Finland ry connects people, ideas and organisations across borders — and puts them to work close to home.
+  paragraphs:
+  - We focus on internationalisation, regional and international networking, and the participation, well-being and quality of life of people in our region — especially young people and young adults.
+  - 'What started as youth-focused work has grown into something broader: today we run activities and services for young adults, families and local communities alike. Throughout, we''ve built close partnerships with regional and municipal authorities, educational institutions, local businesses, associations and other stakeholders.'
+  - We believe international cooperation, diverse backgrounds and fresh ideas make communities stronger — more skilled, more connected, more resilient. That's the opportunity we create for people to learn, participate, grow their skills and become active members of their communities.
+work:
+  label: What we do
+  heading: Let's work together
+  intro: We build practical opportunities to learn, participate, develop new skills and make connections that last.
+  cards:
+  - title: Non-formal education & practical learning
+    text: Learning that happens by doing — workshops, courses and hands-on activities outside the classroom.
+  - title: Youth & young adult participation
+    text: Activities that give young people a real say, and real practice at taking part in their own communities.
+  - title: Community development
+    text: Working with residents, associations and municipalities to strengthen the places people actually live in.
+  - title: Constructive dialogue & facilitation
+    text: Facilitated conversation across differences, using certified TimeOut (Erätauko) tools and methods.
+  - title: Project design & implementation
+    text: From first idea to funded, delivered project — design, application, coordination and reporting.
+  - title: Partnership building
+    text: Finding the right partners, locally and internationally, and keeping those relationships working.
+  closing: We work hand-in-hand with municipalities, regional authorities, educational institutions, local businesses, associations and international partners.
+quote:
+  text: If you want to go fast, go alone. If you want to go far, go together.
+  caption: How we work
+international:
+  label: International
+  heading: International cooperation with a local focus.
+  paragraphs:
+  - International cooperation sits at the heart of what we do. We bring global ideas, people and networks into Kainuu — and open doors for local people and organisations to connect with partners abroad.
+  - Our projects have spanned youth participation, social entrepreneurship, intercultural communication, community development, creative learning and regional cooperation.
+  link_text: See a few project examples
+projects:
+  label: Selected work
+  heading: A few project examples
+  entries:
+  - title: Recycling Roadshow
+    text: A touring programme bringing recycling and circular-economy learning out to communities.
+    funder: Erasmus+
+    show: true
+  - title: Youth Project Incubator
+    text: Supporting young people to turn their own project ideas into something they can actually run.
+    funder: Leader rural development
+    show: true
+  - title: Build & Play Academy
+    text: A creative pop-up playground designed for rural areas — play as a tool for community building.
+    funder: Leader rural development
+    show: true
+  - title: Social Cross-Border Entrepreneurship
+    text: Developing social entrepreneurship across borders with partners in the Karelia region.
+    funder: CBC Karelia
+    show: true
+  - title: SEED
+    text: Social Entrepreneurship for Education and Development — building enterprise skills through learning.
+    funder: Erasmus+
+    show: true
+  - title: Bridging Youth and Regional Development Through Dialogue
+    text: Structured dialogue between young people and regional decision-makers, in partnership with the Regional Council of Kainuu.
+    funder: Interreg Aurora
+    show: true
+  - title: Navigator
+    text: Support for the employment and integration of international talent in Kajaani.
+    funder: City of Kajaani
+    show: true
+contact:
+  label: Get in touch
+  heading: Have an idea? Let's talk.
+  text: Got an idea for a project, event or new activity? Looking for a local, national or international partner? Launch Pad Finland ry is always open to new ideas and new kinds of cooperation.
+  email_button: Email us
+  facebook_button: Find us on Facebook
+news:
+  label: In the news
+  heading: What others have written
+  entries:
+  - title: Launch Pad Finland (NGO)
+    source: Anna Lindh Foundation
+    link: https://www.annalindhfoundation.org/
+  - title: Kajaani association developed social entrepreneurship in cooperation project
+    source: OPH
+    link: https://www.oph.fi/
+  - title: Experiences from the international students' employment path
+    source: Kainuun Liitto
+    link: https://kainuunliitto.fi/
+footer:
+  text: Connecting people, ideas and organisations across borders — and putting them to work close to home in the Kainuu Region since 2016.
+  on_this_page: Explore
+  contact_heading: Get in touch
+  place: Kainuu Region, Finland
+alt:
+  logo: Launch Pad Finland ry logo — a lightbulb in a winter hat
+  hero: A group standing on a snowy hilltop in Kainuu with their arms raised
+  about: An international group gathered together on a staircase in Kajaani
+  quote: A snow-covered river at dusk in the Kainuu Region
+  international: An international workshop group working around a table covered in plans
+  band: Adults building a pop-up playground from large blue foam blocks at a Build & Play Academy session
+  contact: The northern lights over a snowy forest in Kainuu
