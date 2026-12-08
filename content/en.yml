@@ -98,12 +98,15 @@ news:
   - title: Launch Pad Finland (NGO)
     source: Anna Lindh Foundation
     link: https://www.annalindhfoundation.org/
+    show: true
   - title: Kajaani association developed social entrepreneurship in cooperation project
     source: OPH
     link: https://www.oph.fi/
+    show: true
   - title: Experiences from the international students' employment path
     source: Kainuun Liitto
     link: https://kainuunliitto.fi/
+    show: true
 footer:
   text: Connecting people, ideas and organisations across borders — and putting them to work close to home in the Kainuu Region since 2016.
   on_this_page: Explore

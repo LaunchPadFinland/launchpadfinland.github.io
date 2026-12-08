@@ -180,6 +180,11 @@ content:
         label: Funder tag
         type: string
         description: e.g. Erasmus+, Leader. Empty = no tag
+      - name: link
+        label: Link to the project (optional)
+        type: string
+        description: 'A full address starting with https:// — the project''s own page, or a partner''s
+          page about it. Leave it empty and the card has no link.'
       - name: show
         label: Show on site
         type: boolean
@@ -448,6 +453,11 @@ content:
         label: Funder tag
         type: string
         description: e.g. Erasmus+, Leader. Empty = no tag
+      - name: link
+        label: Link to the project (optional)
+        type: string
+        description: 'A full address starting with https:// — the project''s own page, or a partner''s
+          page about it. Leave it empty and the card has no link.'
       - name: show
         label: Show on site
         type: boolean

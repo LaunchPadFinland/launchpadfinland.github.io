@@ -194,11 +194,13 @@
     <hr class="rule">
 
     <div class="projects">
-      {% for pr in c.projects.entries if pr.show is not sameas false %}<article class="project">
-        <h3>{{ pr.title }}</h3>
+      {% for pr in c.projects.entries if pr.show is not sameas false %}
+      {%- set plink = pr.get('link') %}
+      {% if plink %}<a class="project project--linked" href="{{ plink }}" target="_blank" rel="noopener">{% else %}<article class="project">{% endif %}
+        <h3>{{ pr.title }}{% if plink %}<span class="project__ext" aria-hidden="true">&nearr;</span>{% endif %}</h3>
         <p>{{ pr.text }}</p>
         {% if pr.funder %}<span class="tag">{{ pr.funder }}</span>{% endif %}
-      </article>
+      {% if plink %}</a>{% else %}</article>{% endif %}
       {% endfor %}
     </div>
   </div>

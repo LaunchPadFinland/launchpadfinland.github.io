@@ -541,3 +541,20 @@ p:last-child { margin-bottom: 0; }
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+/* A project card is only clickable when a link has been filled in for it. */
+.project--linked { text-decoration: none; }
+.project--linked:hover {
+  text-decoration: none;
+  border-color: var(--orange);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(39,39,39,.10);
+}
+.project--linked h3 { color: var(--ink); }
+.project--linked:hover h3 { color: var(--orange-dark); }
+.project__ext {
+  display: inline-block;
+  margin-left: .35rem;
+  color: var(--orange);
+  font-size: .9em;
+}

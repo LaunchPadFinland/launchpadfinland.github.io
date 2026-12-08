@@ -98,12 +98,15 @@ news:
   - title: Launch Pad Finland (järjestö)
     source: Anna Lindh Foundation
     link: https://www.annalindhfoundation.org/
+    show: true
   - title: Kajaanilainen yhdistys kehitti yhteiskunnallista yrittäjyyttä yhteistyöhankkeessa
     source: OPH
     link: https://www.oph.fi/
+    show: true
   - title: Kokemuksia kansainvälisten opiskelijoiden työllistymispolulta
     source: Kainuun liitto
     link: https://kainuunliitto.fi/
+    show: true
 footer:
   text: Yhdistämme ihmisiä, ideoita ja organisaatioita yli rajojen ja tuomme ne käyttöön lähellä kotia Kainuussa – vuodesta 2016.
   on_this_page: Sivulla
