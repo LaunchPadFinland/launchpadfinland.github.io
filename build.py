@@ -40,3 +40,35 @@ for lang, out, base, path, locale in PAGES:
     '<meta http-equiv="refresh" content="0; url=../"></head>'
     '<body><a href="../">Launch Pad Finland ry</a></body></html>\n', encoding="utf-8")
 print("built en/index.html (redirect)")
+
+# --- sitemap.xml ------------------------------------------------------------
+# Lists both language versions and declares them as translations of each other, so the
+# two pages are read as one site in two languages rather than duplicate content.
+from datetime import date
+today = date.today().isoformat()
+urls = "".join(
+    f'  <url>\n'
+    f'    <loc>{settings["site_url"]}/{path}</loc>\n'
+    f'    <lastmod>{today}</lastmod>\n'
+    f'    <xhtml:link rel="alternate" hreflang="en" href="{settings["site_url"]}/"/>\n'
+    f'    <xhtml:link rel="alternate" hreflang="fi" href="{settings["site_url"]}/fi/"/>\n'
+    f'    <xhtml:link rel="alternate" hreflang="x-default" href="{settings["site_url"]}/"/>\n'
+    f'  </url>\n'
+    for _, _, _, path, _ in PAGES
+)
+(ROOT / "sitemap.xml").write_text(
+    '<?xml version="1.0" encoding="UTF-8"?>\n'
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+    '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+    f'{urls}</urlset>\n', encoding="utf-8")
+print("built sitemap.xml")
+
+# --- robots.txt -------------------------------------------------------------
+# Deliberately always allows crawling, even while hide_from_google is on: a search engine
+# has to be able to FETCH a page to see its "noindex" tag. Blocking here instead would
+# leave the page eligible to appear in results with no description.
+(ROOT / "robots.txt").write_text(
+    "User-agent: *\n"
+    "Allow: /\n"
+    f"\nSitemap: {settings['site_url']}/sitemap.xml\n", encoding="utf-8")
+print("built robots.txt")
