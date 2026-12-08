@@ -259,13 +259,19 @@ p:last-child { margin-bottom: 0; }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: clamp(2.5rem, 6vw, 5rem);
-  align-items: center;
+  align-items: stretch;      /* the photo column matches the text column's height */
 }
 .split--reverse .split__media { order: -1; }
+/* The photo fills its column rather than sitting in a fixed 4:3 box. A long text
+   block used to leave a large gap beside it (376px in "Who we are"), and the
+   portrait group photo there was being cropped to landscape to boot. */
+.split__media { display: flex; }
 .split__media img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
+  min-height: clamp(320px, 42vw, 560px);
   object-fit: cover;
+  object-position: center 30%;   /* favour faces, which sit high in group photos */
 }
 
 /* --- work / capability cards --------------------------------------------- */
@@ -448,6 +454,14 @@ p:last-child { margin-bottom: 0; }
   .split { grid-template-columns: 1fr; }
   .split--reverse .split__media { order: 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Single column: there is no text to match in height, so show each photo at its
+     own proportions instead of cropping it into a box. */
+  .split__media img {
+    height: auto;
+    min-height: 0;
+    object-position: center;
+  }
 }
 
 /* The menu switches to the hamburger earlier than the content collapses:

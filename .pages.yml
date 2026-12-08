@@ -583,7 +583,7 @@ content:
     - name: about
       label: '''Who we are'' photo'
       type: image
-      description: Landscape 4:3, about 1600 × 1200 px, JPG. Cropped to 4:3 from the centre.
+      description: Portrait works best, about 1200 × 1600 px, JPG. On a computer it fills the height of the text beside it, so a tall photo suits it; a wide photo is cropped at the sides. On a phone it is shown whole.
     - name: quote
       label: Quote photo
       type: image
@@ -591,7 +591,7 @@ content:
     - name: international
       label: '''International'' photo'
       type: image
-      description: Landscape 4:3, about 1600 × 1200 px, JPG. Cropped to 4:3 from the centre.
+      description: Portrait works best, about 1200 × 1600 px, JPG. On a computer it fills the height of the text beside it, so a tall photo suits it; a wide photo is cropped at the sides. On a phone it is shown whole.
     - name: band
       label: Wide photo between sections
       type: image
