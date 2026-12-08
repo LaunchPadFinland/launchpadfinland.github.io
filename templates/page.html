@@ -220,7 +220,7 @@
   </div>
 </section>
 
-{% set news = c.news.entries | selectattr('title') | list %}{% if news %}
+{% set news = c.news.entries | selectattr('title') | rejectattr('show', 'sameas', false) | list %}{% if news %}
 <!-- In the news --------------------------------------------------------- -->
 <section class="section section--tight" id="news">
   <div class="shell reveal">

@@ -1,6 +1,12 @@
 # Pages CMS setup (app.pagescms.org) — what LPF sees in the editor. Marina maintains this file.
 # Field names must match content/*.yml — build.py reads them.
+settings:
+  # History shows WHO edited (Tanja or Marina), not "Pages CMS".
+  commit:
+    identity: user
 media:
+  # rename: true keeps uploaded filenames safe (Latin, lowercase, no spaces).
+  rename: true
   input: assets/img
   output: assets/img
   extensions:
@@ -219,6 +225,10 @@ content:
       - name: title
         label: Headline (as in the article)
         type: string
+      - name: show
+        label: Show on site
+        type: boolean
+        description: Switch off to hide this item without deleting it
       - name: source
         label: Publication
         type: string
@@ -483,6 +493,10 @@ content:
       - name: title
         label: Headline (as in the article)
         type: string
+      - name: show
+        label: Show on site
+        type: boolean
+        description: Switch off to hide this item without deleting it
       - name: source
         label: Publication
         type: string
@@ -565,22 +579,28 @@ content:
     - name: hero
       label: Top photo
       type: image
+      description: Landscape, about 2000 × 1200 px, JPG. Fills the whole screen — top and bottom are cropped. Keep faces near the middle, slightly above centre.
     - name: about
       label: '''Who we are'' photo'
       type: image
+      description: Landscape 4:3, about 1600 × 1200 px, JPG. Cropped to 4:3 from the centre.
     - name: quote
       label: Quote photo
       type: image
+      description: Landscape, about 2000 × 1200 px, JPG. Darkened with the quote on top — avoid busy photos.
     - name: international
       label: '''International'' photo'
       type: image
+      description: Landscape 4:3, about 1600 × 1200 px, JPG. Cropped to 4:3 from the centre.
     - name: band
       label: Wide photo between sections
       type: image
+      description: Very wide, about 2000 × 700 px, JPG. Shown as a narrow strip — top and bottom cropped hard. Keep people near the middle.
     - name: contact
       label: Contact photo
       type: image
-    description: Landscape photos. Change the description in each language too.
+      description: Landscape, about 2000 × 1200 px, JPG. Darkened with text on top — avoid busy photos.
+    description: Six photos, shared by both languages. Each field says the size it needs. Upload the file itself — never paste a link from Drive, Facebook or Dropbox. After changing a photo, update its description in both languages.
   - name: site_url
     label: Site address — Marina only
     type: string
