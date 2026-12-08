@@ -1,6 +1,6 @@
 # Shared by both languages — contact details, photos, site address.
 site_url: https://launchpadfinland.fi
-hide_from_google: true
+hide_from_google: false
 email: info.launchpadfinland@gmail.com
 facebook: https://www.facebook.com/launchpadfinland
 instagram: https://www.instagram.com/launchpadfinland/
