@@ -16,8 +16,10 @@ load = lambda name: yaml.safe_load((ROOT / "content" / name).read_text(encoding=
 
 settings = load("settings.yml")
 settings["site_url"] = settings["site_url"].rstrip("/")
-UI = {"fi": {"lang_label": "Kieli / Language", "menu_label": "Valikko"},
-      "en": {"lang_label": "Language / Kieli", "menu_label": "Menu"}}
+UI = {"fi": {"lang_label": "Kieli / Language", "menu_label": "Valikko",
+             "credit": "Sivuston toteutus:"},
+      "en": {"lang_label": "Language / Kieli", "menu_label": "Menu",
+             "credit": "Site by"}}
 PAGES = [  # lang, output file, prefix to the site root, path for canonical, og locale
     ("en", "index.html", "", "", "en_GB"),
     ("fi", "fi/index.html", "../", "fi/", "fi_FI"),

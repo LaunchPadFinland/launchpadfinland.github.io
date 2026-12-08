@@ -1,4 +1,4 @@
-# Pages CMS setup (app.pagescms.org) — what LPF sees in the editor. Marina maintains this file.
+# Pages CMS setup (app.pagescms.org) — defines what LPF sees in the editor.
 # Field names must match content/*.yml — build.py reads them.
 settings:
   # History shows WHO edited (Tanja or Marina), not "Pages CMS".
@@ -602,10 +602,10 @@ content:
       description: Landscape, about 2000 × 1200 px, JPG. Darkened with text on top — avoid busy photos.
     description: Six photos, shared by both languages. Each field says the size it needs. Upload the file itself — never paste a link from Drive, Facebook or Dropbox. After changing a photo, update its description in both languages.
   - name: site_url
-    label: Site address — Marina only
+    label: Site address — technical, leave as it is
     type: string
-    description: e.g. https://launchpadfinland.fi — no slash at the end
+    description: The site's own address. Changing it breaks how Google sees the site.
   - name: hide_from_google
-    label: Hide from Google — Marina only
+    label: Hide from Google — technical, leave as it is
     type: boolean
-    description: On until the texts are approved
+    description: Off. Switching it on removes the whole site from Google search results.
