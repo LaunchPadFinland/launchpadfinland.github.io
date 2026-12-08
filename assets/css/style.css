@@ -274,6 +274,17 @@ p:last-child { margin-bottom: 0; }
   object-position: center 30%;   /* favour faces, which sit high in group photos */
 }
 
+/* "International" keeps the original look: a 4:3 photo, centred beside its text.
+   Marina's call, 8 Dec — its text is short enough that the full-height treatment
+   isn't needed, and the landscape workshop photo suits a 4:3 frame. */
+.split--reverse { align-items: center; }
+.split--reverse .split__media img {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+  object-position: center;
+}
+
 /* --- work / capability cards --------------------------------------------- */
 
 .cards {
